@@ -1,5 +1,12 @@
 # KnocbackDisplacementUtility (akd)
 
+![Disclaimer](https://img.shields.io/badge/DISCLAIMER-red?style=for-the-badge)
+
+> [!WARNING]
+> **I do not promote cheating.** This mod is meant for private worlds, testing and messing around
+> with friends. Using it on public servers breaks the rules of most servers and can get you banned.
+> **Use at your own risk on public servers.**
+
 A client-side Fabric mod for **Minecraft 1.21.11**. Press a key, and the mod flicks your view to the
 side, holds it for a moment, turns back to your real aim and clicks — so the hit lands where you aim
 while the knockback goes out rotated by the configured angle.
