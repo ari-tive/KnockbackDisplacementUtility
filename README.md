@@ -1,4 +1,4 @@
-# KnocbackDisplacementUtility (akd)
+# KnockbackDisplacementUtility (akd)
 
 ![Disclaimer](https://img.shields.io/badge/DISCLAIMER-red?style=for-the-badge)
 
